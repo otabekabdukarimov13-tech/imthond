@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+
+
+<div id="progressBar"></div>
+
+<header class="header">
+    <div class="container nav">
+        <h1 class="logo">Физические изменения</h1>
+        <ul class="nav-links">
+            <li><a href="#about">О теме</a></li>
+            <li><a href="#theory">Теория</a></li>
+            <li><a href="#states">Состояния</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#comparison">Сравнение</a></li>
+            <li><a href="#timeline">Процесс</a></li>
+            <li><a href="#quiz">Тест</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+        <button id="themeToggle">🌙</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-overlay">
+        <h2>Глобальное исследование физических изменений</h2>
+        <p>Научное объяснение процессов, которые не изменяют химический состав вещества</p>
+        <a href="#about" class="btn">Начать изучение</a>
+    </div>
+</section>
+
+<main>
+
+<section id="about" class="section">
+<div class="container">
+<h2>Что такое физические изменения?</h2>
+<p>
+Физические изменения — это изменения формы, состояния, плотности, объёма или размера вещества,
+при которых его молекулярная структура остаётся неизменной.
+</p>
+</div>
+</section>
+
+<section id="theory" class="section light">
+<div class="container">
+<h2>Научная теория</h2>
+<p>
+Во время физических изменений молекулы не образуют новых веществ.
+Изменяются только физические характеристики.
+</p>
+</div>
+</section>
+
+<section id="states" class="section">
+<div class="container">
+<h2>Агрегатные состояния</h2>
+<div class="cards">
+<div class="card"><h3>Твёрдое</h3><p>Чёткая форма и объём.</p></div>
+<div class="card"><h3>Жидкое</h3><p>Нет формы, есть объём.</p></div>
+<div class="card"><h3>Газообразное</h3><p>Нет формы и объёма.</p></div>
+</div>
+</div>
+</section>
+
+<section id="gallery" class="section light">
+<div class="container">
+<h2>Галерея процессов</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+<img src="https://images.unsplash.com/photo-1581091870627-3b5de4c61f7f">
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b">
+</div>
+</div>
+</section>
+
+<section id="comparison" class="section">
+<div class="container">
+<h2>Сравнение с химическими изменениями</h2>
+<table>
+<tr><th>Физические</th><th>Химические</th></tr>
+<tr><td>Нет изменения состава</td><td>Новый состав</td></tr>
+<tr><td>Обратимы</td><td>Необратимы</td></tr>
+<tr><td>Нет новой реакции</td><td>Есть реакция</td></tr>
+</table>
+</div>
+</section>
+
+<section id="timeline" class="section light">
+<div class="container">
+<h2>Переход воды</h2>
+<div class="timeline">
+<div>❄ Лёд</div>
+<div>💧 Вода</div>
+<div>☁ Пар</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container stats">
+<div><h3 class="counter" data-target="100">0</h3><p>% сохранения состава</p></div>
+<div><h3 class="counter" data-target="3">0</h3><p>Состояния</p></div>
+<div><h3 class="counter" data-target="1000">0</h3><p>Примеров</p></div>
+</div>
+</section>
+
+<section id="quiz" class="section light">
+<div class="container">
+<h2>Тест (3 вопроса)</h2>
+<div class="quiz-item">
+<p>Лёд тает — это?</p>
+<button onclick="answer(true)">Физическое</button>
+<button onclick="answer(false)">Химическое</button>
+<p id="quizResult"></p>
+</div>
+</div>
+</section>
+
+<section id="faq" class="section">
+<div class="container">
+<h2>FAQ</h2>
+<div class="faq-item">
+<h4 onclick="toggleFAQ(this)">Можно ли вернуть вещество?</h4>
+<p>Да, физические изменения обратимы.</p>
+</div>
+<div class="faq-item">
+<h4 onclick="toggleFAQ(this)">Изменяется ли молекула?</h4>
+<p>Нет, молекула остаётся прежней.</p>
+</div>
+</div>
+</section>
+
+<section id="quiz" class="section light">
+<div class="container">
+<h2>Новый тест по физическим изменениям</h2>
+<div id="quizContainer">
+    <p id="question">Вопрос будет здесь</p>
+    <div id="answers">
+        <button class="answerBtn">Ответ 1</button>
+        <button class="answerBtn">Ответ 2</button>
+        <button class="answerBtn">Ответ 3</button>
+        <button class="answerBtn">Ответ 4</button>
+    </div>
+    <p id="quizResult"></p>
+    <button id="nextBtn">Следующий вопрос</button>
+</div>
+</div>
+</section>
+
+
+<section id="quiz" class="section light">
+<div class="container">
+<h2>Тест по физическим изменениям</h2>
+
+<div id="quizContainer">
+  <p id="question">Вопрос появится здесь</p>
+  <div id="answers">
+     <button class="answerBtn">Ответ 1</button>
+        <button class="answerBtn">Ответ 2</button>
+        <button class="answerBtn">Ответ 3</button>
+        <button class="answerBtn">Ответ 4</button>
+  </div>
+  <p id="quizResult"></p>
+  <button id="nextBtn">Следующий вопрос</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="section light">
+<div class="container">
+<h2>Связаться с нами</h2>
+<form id="contactForm">
+<input type="text" placeholder="Имя" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Сообщение"></textarea>
+<button type="submit">Отправить</button>
+</form>
+</div>
+</section>
+
+
+
+</main>
+
+<footer class="footer">
+<p>© 2026 | Образовательный научный портал</p>
+</footer>
+
+
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
